@@ -104,4 +104,5 @@ go run ./cmd/cliv --json
 - mise のインストール案内は `mise use -g github:munakata-hisashi/cliv@0.2.0`。macOS arm64 で GitHub バックエンドの自動選択と有効化を検証済み。再検証は HOME・mise の設定／データ／キャッシュを一時環境に分離する。手順と検証範囲は `docs/mise-install.md` を参照。
 - ローカルビルドの `cliv --version` は `dev`。リリース版は ldflags でタグのバージョンを埋め込む。
 - 表示・JSON・オプションの仕様を変更したら、関連テストと `README.md` も更新する。
+- `README.md` は利用者向けの記載だけにする。CI とリリース手順は `docs/release.md`、計測手順は `docs/collection-metrics.md` と `docs/runtime-metrics.md` を参照する。
 - ユーザーの実環境設定やインストール済みツールは、確認のために勝手に変更しない。
